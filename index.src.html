@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LD International Online Pathway | Start Here. Go Further.</title>
-<meta name="description" content="Begin an online pathway in Business and Management or Accounting and Finance with LD International, with application support from MSM Unify.">
+<title>LD International Online Pathway | Start Here. Your Potential Path to the UK.</title>
+<meta name="description" content="Study Business and Management or Accounting and Finance online with LD International, with potential progression to a UK university, subject to requirements. Application support from MSM Unify.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B0B0C">
-<meta property="og:title" content="Start Here. Go Further. | LD International with MSM Unify">
-<meta property="og:description" content="Start online from home with LD International. Check your eligibility today.">
+<meta property="og:title" content="Start Here. Your potential path to the UK. | LD International with MSM Unify">
+<meta property="og:description" content="Start online from home with LD International. See fees, entry requirements and key dates.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,9 +88,10 @@ nav{position:fixed;top:.9rem;left:0;right:0;z-index:var(--z-nav);display:flex;ju
 .route path{fill:none;stroke:url(#rg);stroke-width:2;stroke-linecap:round;stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.4s .6s var(--ease) forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 .hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,5rem);align-items:center}
-.hero h1{font-size:clamp(3rem,7.4vw,6.4rem);margin-bottom:1.2rem}
+.hero h1{margin-bottom:1.2rem}
 .hero h1 span{display:block}
-.hero h1 .accent{color:var(--ldi-soft)}
+.hero h1 .big1{font-size:clamp(3.6rem,8.6vw,7.6rem);font-weight:800;line-height:.98;letter-spacing:-.045em}
+.hero h1 .accent{color:var(--ldi-soft);font-size:clamp(1.9rem,3.6vw,3.2rem);margin-top:.6rem;max-width:17ch;text-wrap:balance}
 .hero .sub{font-size:clamp(1.05rem,1.6vw,1.3rem);color:#e6e6e6;max-width:30ch}
 .hero .alt{margin-top:1.6rem}
 
@@ -168,6 +169,7 @@ nav{position:fixed;top:.9rem;left:0;right:0;z-index:var(--z-nav);display:flex;ju
 
 /* programmes: image-led */
 .progs{background:var(--ink-2)}
+#faq{border-top:1px solid var(--line)}
 .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:3rem}
 .pc{position:relative;min-height:clamp(480px,62vw,640px);border-radius:var(--r-card);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;cursor:pointer;box-shadow:inset 0 0 0 1px var(--line)}
 .pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
@@ -257,7 +259,8 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
   .pill .btn{display:none}
   .plate{padding:.4rem 1.1rem;gap:.8rem}
   .logo{height:36px}.logo.m{height:32px}
-  .hero h1{font-size:clamp(2.8rem,14vw,4rem)}
+  .hero h1 .big1{font-size:clamp(3.2rem,17vw,4.6rem)}
+  .hero h1 .accent{font-size:clamp(1.7rem,8vw,2.3rem)}
   .final .ctas .btn{width:100%;justify-content:space-between}
 }
 @media (max-width:380px){.plate{gap:.6rem;padding:.35rem .8rem}.logo{height:30px}.logo.m{height:26px}}
@@ -267,9 +270,49 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
   .route path{stroke-dashoffset:0}
   .rail i{transform:none}
 }
+.eyebrow.dl{font-size:12.5px;letter-spacing:.12em;color:#fff;background:rgba(240,84,9,.2);box-shadow:inset 0 0 0 1px rgba(255,122,61,.65);border-radius:999px;padding:.45rem 1rem}
+
+/* webinar bar */
+.wbar{position:fixed;top:0;left:0;right:0;z-index:calc(var(--z-nav) + 1);min-height:var(--bar-h);display:flex;align-items:center;justify-content:center;gap:1rem;padding:.45rem 1rem;background:var(--ldi);color:var(--btn-ink);font-size:.88rem;font-weight:500;line-height:1.35}
+.wbar b{font-family:var(--display);font-weight:800}
+.wbar a{flex:none;background:var(--btn-ink);color:#fff;border-radius:999px;padding:.55rem 1.2rem;font-family:var(--display);font-weight:700;font-size:.85rem;white-space:nowrap}
+.wbar a:hover{background:#000}
+html.has-bar{--bar-h:52px;scroll-padding-top:var(--bar-h)}
+html.has-bar nav{top:calc(var(--bar-h) + .7rem)}
+html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
+@media (max-width:640px){.wbar{justify-content:space-between;font-size:.78rem;gap:.7rem}.wbar .long{display:none}}
+
+/* fees and entry requirements */
+.tbl{width:100%;border-collapse:collapse;margin-top:2.4rem;font-size:.95rem}
+.tbl th,.tbl td{text-align:left;padding:1rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl thead th{font-size:.78rem;font-weight:500;color:var(--grey)}
+.tbl tbody th{font-weight:500;color:#fff}
+.tbl td{color:#e6e6e6}
+.tbl td.money{font-family:var(--display);font-weight:700;font-size:1.25rem}
+.facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.8rem 2rem;margin-top:1.8rem}
+.facts li{font-size:.9rem;color:#d6d6d6;padding-left:1.5rem;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:.75em;width:.8rem;height:1px;background:var(--ldi-soft)}
+.reqgrid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.4rem}
+.reqgrid h3{margin-bottom:.9rem}
+.reqgrid dt{font-size:.75rem;color:var(--grey);margin-top:.9rem}
+.reqgrid dd{font-size:.95rem;color:#e6e6e6}
+.reqgrid dd.mine{color:#ffe0d0;font-weight:500}
+.pick{max-width:22rem;margin-top:2rem}
+.unis{background:var(--ink-2)}
+.ulist{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.ulist li{padding:1.4rem;border-radius:var(--r-card);background:var(--ink-3);box-shadow:inset 0 0 0 1px var(--line);font-family:var(--display);font-weight:700;line-height:1.3}
+.ulist small{display:block;font-family:var(--body);font-weight:300;color:var(--grey);margin-top:.4rem}
+.pending{display:inline-block;margin-bottom:1rem;padding:.35rem .8rem;border-radius:999px;background:#fff3cd;color:#533f03;font-size:.78rem;font-weight:600}
+@media (max-width:900px){.reqgrid,.facts{grid-template-columns:1fr}.ulist{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.tbl{font-size:.85rem}.tbl th,.tbl td{padding:.8rem .4rem}.tbl td.money{font-size:1.05rem}.ulist{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+
+<div class="wbar" id="wbar" hidden>
+  <span><span class="long">Free live webinar: </span><b>Careers That Travel</b> &middot; 3 Dec<span class="long">ember, 6:30 PM IST (13:00 UTC)</span></span>
+  <a id="wbar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register_bar">Register Now</a>
+</div>
 
 <nav aria-label="Primary">
   <div class="pill">
@@ -278,7 +321,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
       <span class="vd"></span>
       <img class="logo m" src="img/msmunify-logo.png" alt="MSM Unify" width="300" height="94">
     </a>
-    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#webinar" id="webinar-link">Webinar</a><a href="#faq">FAQ</a></div>
+    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#fees">Fees</a><a href="#webinar" id="webinar-link">Webinar</a><a href="#faq">FAQ</a></div>
     <a class="btn mag" href="#apply" data-track="nav_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
   </div>
 </nav>
@@ -292,11 +335,11 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
 
   <div class="wrap hgrid">
     <div>
-      <span class="eyebrow rv">January start: applications closing December</span>
-      <h1 class="rv" style="--d:1"><span>Start Here.</span><span class="accent">Go Further.</span></h1>
-      <p class="sub rv" style="--d:2" id="sub">Big plans. No packing, yet. Potential UK progression, subject to academic and English language requirements.</p>
+      <span class="eyebrow dl rv" data-deadline="eyebrow">Apply by 1 December 2026 for the January 2027 start</span>
+      <h1 class="rv" style="--d:1"><span class="big1">Start Here.</span><span class="accent">Your potential path to the UK.</span></h1>
+      <p class="sub rv" style="--d:2" id="sub">Study online from home first. Potential progression to a UK university is subject to academic and English language requirements.</p>
       <p class="alt rv" style="--d:3"><a class="link" id="wa-hero" href="#" target="_blank" rel="noopener" data-track="wa_hero">Prefer to talk? Message MSM Unify on WhatsApp</a></p>
-      <p class="roll rv" style="--d:4">Applying later? Admissions are rolling, with the next unit starting in February.</p>
+      <p class="roll rv" style="--d:4" data-deadline="roll">Classes begin 11 January 2027. Applying after 1 December? Admissions are rolling, with the next unit starting in February.</p>
     </div>
 
     <div class="card rv" style="--d:2" id="apply">
@@ -438,7 +481,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
       <h2 class="rv">Careers That Travel.</h2>
       <p class="lead rv" style="--d:1">A free live session on skills and study choices for a global career. Academic, careers and admissions colleagues from LD International, hosted by MSM Unify.</p>
       <div class="ctas rv" style="--d:2">
-        <a class="btn mag" id="webinar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register">Reserve my webinar place <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="btn mag" id="webinar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register">Register Now <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
       </div>
       <p class="muted rv" style="--d:3;margin-top:1rem;font-size:.82rem" id="webinar-note">Registration is separate from the eligibility form. The session is recorded.</p>
     </div>
@@ -454,32 +497,80 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
   <div class="bg"><img src="img/campus.jpg" alt="A UK university quad at sunset seen through a study window" loading="lazy" width="1800" height="771"></div>
   <div class="wrap">
     <h2 id="statement">Potential progression to a UK university, subject to academic and English language requirements.</h2>
-    <p class="fine rv">We never promise admission, a visa or a job.</p>
+    <p class="fine rv">Admission, university progression and visa decisions each follow their own requirements.</p>
+  </div>
+</section>
+
+<section class="unis" id="universities" hidden>
+  <div class="wrap">
+    <span class="pending" id="uni-pending" hidden>Review only: awaiting LD Training's written approval</span>
+    <h2>Where your pathway could lead.</h2>
+    <p class="lead">Selected UK destination universities listed by LD Training. Potential progression is subject to academic and English language requirements, and each university makes its own admission decision.</p>
+    <ul class="ulist" id="ulist"></ul>
   </div>
 </section>
 
 <section id="requirements">
   <div class="wrap">
-    <span class="eyebrow rv">Straight answers</span>
-    <h2 class="rv" style="--d:1">Requirements, in plain language.</h2>
-    <div class="bento">
-      <article class="spot b1 rv">
-        <h3>Entry conditions</h3>
-        <p>Admission is assessed against the programme requirements. Potential progression to a UK university depends on meeting the relevant academic and English language requirements.</p>
-        <ul class="check"><li>Your highest qualification and completion year</li><li>Your English language test status</li><li>Your preferred intake and study commitment</li></ul>
-        <div class="note">Exact requirements depend on your country and qualification. Share your details and a counsellor confirms them in one conversation.</div>
+    <span class="eyebrow rv">Entry requirements</span>
+    <h2 class="rv" style="--d:1">See where you can start.</h2>
+    <p class="lead rv" style="--d:2">The same entry requirements apply to Business and Management and to Accounting and Finance. Choose your country to see the guidance for your qualifications.</p>
+    <div class="f pick"><label for="rc">Your country</label>
+      <select id="rc"><option>India</option><option>Pakistan</option><option>Sri Lanka</option><option>Bangladesh</option><option>Nepal</option><option>United Arab Emirates</option><option>Nigeria</option><option>Ghana</option><option>Kenya</option><option>Tanzania</option><option>Zimbabwe</option><option>Malaysia</option><option>Indonesia</option></select></div>
+    <div class="reqgrid">
+      <article class="spot rv">
+        <h3>Start at Level 3</h3>
+        <dl><dt>Academic</dt><dd>5 or more GCSEs at grade 4 or above, a Level 2 qualification (120 credits), or an international equivalent</dd>
+        <dt>Guidance for <span class="cname">India</span></dt><dd class="mine" id="r3"></dd>
+        <dt>English language</dt><dd>IELTS 5.5, no band below 5.0, or an accepted equivalent</dd></dl>
       </article>
-      <article class="img-cell b2 rv" style="--d:1">
+      <article class="spot rv" style="--d:1">
+        <h3>Start at Level 4</h3>
+        <dl><dt>Academic</dt><dd>A Level 3 qualification (120 credits) or an international equivalent. Related and unrelated subjects are considered</dd>
+        <dt>Guidance for <span class="cname">India</span></dt><dd class="mine" id="r4"></dd>
+        <dt>English language</dt><dd>IELTS 5.5, no band below 5.5, or an accepted equivalent</dd></dl>
+      </article>
+    </div>
+    <div class="note rv">Level 5 needs a Level 4 qualification (120 credits) and IELTS 6.0, no band below 5.5. Postgraduate applications open in January 2027 for a March 2027 start. Admissions confirms your entry level from your documents.</div>
+  </div>
+</section>
+
+<section class="progs" id="fees">
+  <div class="wrap">
+    <span class="eyebrow rv">Programme fees</span>
+    <h2 class="rv" style="--d:1">What it costs, level by level.</h2>
+    <table class="tbl rv">
+      <thead><tr><th scope="col">Study level</th><th scope="col">Business and Management</th><th scope="col">Accounting and Finance</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Level 3</th><td class="money">&pound;4,990</td><td class="money">&pound;2,600</td></tr>
+        <tr><th scope="row">Level 4</th><td class="money">&pound;4,990</td><td class="money">&pound;4,990</td></tr>
+        <tr><th scope="row">Level 5</th><td class="money">&pound;4,990</td><td class="money">&pound;4,990</td></tr>
+        <tr><th scope="row">Postgraduate, Level 7</th><td class="money">&pound;7,490</td><td class="money">&pound;7,490</td></tr>
+      </tbody>
+    </table>
+    <ul class="facts rv">
+      <li>Fees are per study level and paid directly to LD Training</li>
+      <li>No application fee and no UK VAT on the course fee</li>
+      <li>A 10% deposit when you accept your offer, the balance before you enrol</li>
+      <li>University tuition after progression is separate and set by the university</li>
+      <li>Optional English classes: &pound;180 for 10 classes, or &pound;540 for a study level</li>
+      <li>Visa and living costs are not included</li>
+    </ul>
+    <p class="later rv">Fees as published by LD International in November 2026. Your offer confirms the amount you pay.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="rv">Support that fits around you.</h2>
+    <div class="bento">
+      <article class="img-cell b1 rv">
         <img src="img/support.jpg" alt="A student on a video call with an education counsellor" loading="lazy" width="1400" height="783">
         <div><h3>People you can name</h3><p>A counsellor guides you from enquiry to application, by video, phone or WhatsApp.</p></div>
       </article>
-      <article class="spot grad-cell b3 rv">
-        <h3>Fees, with no surprises</h3>
-        <p>We share verified tuition and any applicable fees clearly before you apply. Send your country and programme interest to get the correct figures.</p>
-      </article>
-      <article class="spot b4 rv" style="--d:1">
+      <article class="spot grad-cell b2 rv" style="--d:1">
         <h3>A learning format built around your week</h3>
-        <p>The starting stage is delivered online, so you can begin from home. We share the schedule and learning commitment for your chosen programme before you apply.</p>
+        <p>Live online classes and self-study, so you can begin from home. We share your class times before you apply.</p>
       </article>
     </div>
   </div>
@@ -495,10 +586,10 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
       </div>
     </div>
     <div class="rv" style="--d:1">
-      <details open><summary>Is admission guaranteed?<i></i></summary><p>No. Admission is assessed against the programme requirements. Share your details and we will help you understand the eligibility steps.</p></details>
-      <details><summary>Is potential UK progression guaranteed?<i></i></summary><p>No. Potential progression to a UK university is subject to the relevant academic and English language requirements. We can explain the route and what you would need to achieve.</p></details>
-      <details><summary>Is it fully online?<i></i></summary><p>The starting stage is delivered online. We can share the learning format and schedule for your chosen programme.</p></details>
-      <details><summary>How much does it cost?<i></i></summary><p>We will share the verified tuition and any applicable fees clearly before you apply. Send us your country and programme interest for the correct information.</p></details>
+      <details open><summary>How do I get a place?<i></i></summary><p>Check your eligibility in three short steps. A counsellor reviews your qualifications and helps you apply, and LD International makes an offer when you meet the entry requirements.</p></details>
+      <details><summary>How can I progress to a UK university?<i></i></summary><p>Complete your online study levels successfully, then meet the academic and English language requirements of your chosen university. That gives you the potential to progress and complete your degree there. Visas follow their own rules.</p></details>
+      <details><summary>Where and how will I study?<i></i></summary><p>You start online from home, with live classes and self-study. If you progress to a university, you complete your degree there, subject to its requirements.</p></details>
+      <details><summary>How much does it cost?<i></i></summary><p>From &pound;2,600 to &pound;4,990 per undergraduate study level, and &pound;7,490 for the postgraduate level. A 10% deposit applies when you accept your offer. <a class="link" href="#fees">See all fees</a></p></details>
       <details><summary>Can I work while studying?<i></i></summary><p>That depends on your schedule and circumstances. We can explain the learning commitment so you can judge whether it fits your week.</p></details>
     </div>
   </div>
@@ -507,7 +598,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
 <section class="final">
   <div class="wrap">
     <h2 class="rv">Someday is not an intake.</h2>
-    <p class="lead rv" style="--d:1">Applications for the January start close in December. Admissions then continue on a rolling basis for the February unit.</p>
+    <p class="lead rv" style="--d:1" data-deadline="final">Apply by Tuesday 1 December 2026 for the January 2027 start. Admissions then continue on a rolling basis for the February unit.</p>
     <div class="ctas rv" style="--d:2">
       <a class="btn mag" href="#apply" data-track="final_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
       <a class="btn ghost" id="wa-final" href="#" target="_blank" rel="noopener" data-track="wa_final">Chat on WhatsApp <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
@@ -522,7 +613,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
       <div><h4>Talk to MSM Unify</h4><a href="tel:+9118005700174">1800 5700 174 (India toll-free)</a><a id="wa-foot" href="#" target="_blank" rel="noopener">WhatsApp +91 75730 00329</a><a href="mailto:support@msmunify.com">support@msmunify.com</a></div>
       <div><h4>Online</h4><a href="https://www.msmunify.com" target="_blank" rel="noopener">www.msmunify.com</a><a href="https://www.msmunify.com/contact-us/" target="_blank" rel="noopener">All contact details</a></div>
     </div>
-    <p class="legal">LD International programmes, with application support from MSM Unify. Potential progression to a UK university is subject to the relevant academic and English language requirements. Programme details, tuition and intakes are confirmed by LD International before you apply.</p>
+    <p class="legal">LD International programmes, with application support from MSM Unify. Potential progression to a UK university is subject to the relevant academic and English language requirements. Programme details, tuition and intakes are confirmed in your offer from LD International.</p>
   </div>
 </footer>
 
@@ -534,6 +625,8 @@ const CONFIG = {
   API_URL: "/wp-json/ldi/v1/lead",     // WordPress endpoint on msmunify.com, which writes to Zoho
   WEBINAR_REG_URL: "",                 // Zoom registration link. Until set, registration goes through WhatsApp
   WEBINAR_ENDS: "2026-12-03T13:45:00Z",
+  APPLY_BY: "2026-12-01T23:59:59Z",    // January 2027 application deadline given by LD Training
+  SHOW_UNIVERSITIES: false,            // set true only after LD Training approves the names in writing
   WHATSAPP_NUMBER: "917573000329",
   WHATSAPP_TEXT: "Hi, I would like to check my eligibility for the LD International online pathway.",
   WEBINAR_TEXT: "Hi, please register me for the Careers That Travel webinar on 3 December.",
@@ -553,7 +646,7 @@ const DOORS = {
 };
 const q = new URLSearchParams(location.search), mk = (q.get('m')||'').toLowerCase();
 if (DOORS[mk]) {
-  document.getElementById('sub').textContent = DOORS[mk][0] + " Potential UK progression, subject to academic and English language requirements.";
+  document.getElementById('sub').textContent = DOORS[mk][0] + " Potential progression to a UK university is subject to academic and English language requirements.";
   document.getElementById('co').value = DOORS[mk][1];
   document.querySelector('[name=dial]').value = DOORS[mk][2];
 }
@@ -562,9 +655,47 @@ if (DOORS[mk]) {
 const waLink = t => `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
 ['wa-hero','wa-ok','wa-final','wa-foot','wa-err'].forEach(id=>{const a=document.getElementById(id);if(a)a.href=waLink(CONFIG.WHATSAPP_TEXT)});
 
-/* webinar: own registration route, hidden once the session is over */
-document.getElementById('webinar-reg').href = CONFIG.WEBINAR_REG_URL || waLink(CONFIG.WEBINAR_TEXT);
+/* webinar: top bar and section share one registration route, both hidden once the session is over */
+['webinar-reg','wbar-reg'].forEach(id=>document.getElementById(id).href = CONFIG.WEBINAR_REG_URL || waLink(CONFIG.WEBINAR_TEXT));
 if (Date.now() > Date.parse(CONFIG.WEBINAR_ENDS)) ['webinar','webinar-link'].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});
+else { document.getElementById('wbar').hidden=false; document.documentElement.classList.add('has-bar'); }
+
+/* after the January deadline the page moves to the February unit by itself */
+if (Date.now() > Date.parse(CONFIG.APPLY_BY)) {
+  const later={eyebrow:'Applications open for the February 2027 unit',roll:'Admissions are rolling. The next unit starts in February 2027.',final:'Admissions are open on a rolling basis. Apply now for the February 2027 unit.'};
+  document.querySelectorAll('[data-deadline]').forEach(e=>e.textContent=later[e.dataset.deadline]);
+  document.querySelectorAll('#in option').forEach(o=>{if(o.textContent==='January 2027')o.remove()});
+}
+
+/* country guidance from LD Training's academic faculty: [Level 3, Level 4] */
+const REQS={
+  "India":["Standard XII: 50%","Standard XII or Class XII (CBSE, CISC): 65% or above"],
+  "Pakistan":["SSC: 65%, or HSSC: 50%","2-year Senior High School Certificate: 70 to 75% or above"],
+  "Sri Lanka":["O-Levels with credit in at least 5 subjects","National Certificate: 65%, B or Very Good Pass, or A-Levels"],
+  "Bangladesh":["SSC pass grades, or HSC pass grades","HSC CGPA 4.8 out of 5 (78%), a 3-year Polytechnic Diploma at 65%, A-Levels or a recognised foundation course"],
+  "Nepal":["SLC: 60%, or HSC: 55%","A-Levels, or the 2-year Higher Secondary Certificate with 70% or above"],
+  "United Arab Emirates":["Tawjihiyya (Secondary School Certificate): 60%","At least 2 A-Levels, IB 24 to 32 points, UK Foundation 55%, or HCT Diploma CGPA 2.7 out of 4.0"],
+  "Nigeria":["Nigerian Foundation average B, or WASC or SSC grades 1 to 8","WAEC average grade B, A-Levels or IB, or National Diploma Lower Credit (CGPA 2.5 out of 4.0)"],
+  "Ghana":["WAEC (WASSCE) or NECO: grades A to D in 5 subjects","Year 1 of a Ghanaian university degree, A-Levels, IB 28 to 38 points, or Polytechnic National Diploma"],
+  "Kenya":["KCSE: minimum C average","KCSE: grades A to C"],
+  "Tanzania":["Secondary School Leaving Certificate: grades A to C","ACSE: minimum grade C overall"],
+  "Zimbabwe":["O-Levels: at least 5 C grades","A-Levels, IB or a recognised foundation course"],
+  "Malaysia":["SPM: 5 C+ grades, UEC: 50 to 75%, or Year 12 equivalent","Recognised foundation year (2.5 GPA), 3 STPM principals, or 3 A-Levels"],
+  "Indonesia":["STTB SMA: grade 6+ overall","STTB SMA and Ujian Nasional: 7 out of 10 (grade 70) or above, or A-Levels, IB or foundation"]
+};
+const rc=document.getElementById('rc');
+function showReqs(c){if(!REQS[c])return;rc.value=c;document.getElementById('r3').textContent=REQS[c][0];document.getElementById('r4').textContent=REQS[c][1];document.querySelectorAll('.cname').forEach(e=>e.textContent=c)}
+rc.addEventListener('change',()=>showReqs(rc.value));
+document.getElementById('co').addEventListener('change',e=>showReqs(e.target.value));
+showReqs(document.getElementById('co').value||'India');
+
+/* destination universities: off until approved; review copies can preview with ?show=universities */
+const uniPreview = !LIVE && q.get('show')==='universities';
+if (CONFIG.SHOW_UNIVERSITIES || uniPreview) {
+  document.getElementById('ulist').innerHTML=[["Bangor University","North Wales"],["De Montfort University","Leicester"],["University of Hertfordshire","Hatfield"],["University of Staffordshire","Stoke-on-Trent"]].map(u=>`<li>${u[0]}<small>${u[1]}</small></li>`).join('');
+  document.getElementById('universities').hidden=false;
+  document.getElementById('uni-pending').hidden=CONFIG.SHOW_UNIVERSITIES;
+}
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
