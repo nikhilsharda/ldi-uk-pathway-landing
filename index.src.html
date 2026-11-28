@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LDI Online Pathway | Start Here. Go Further.</title>
-<meta name="description" content="Begin an online UK pathway in Business and Management or Accounting and Finance with LD International. Application support from MSM Unify. Potential progression is subject to academic and English language requirements.">
+<title>LD International Online Pathway | Start Here. Go Further.</title>
+<meta name="description" content="Begin an online pathway in Business and Management or Accounting and Finance with LD International, with application support from MSM Unify.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B0B0C">
-<meta property="og:title" content="Start Here. Go Further. | LDI with MSM Unify">
-<meta property="og:description" content="Start online with LDI, with potential progression to a UK university. Check your eligibility today.">
+<meta property="og:title" content="Start Here. Go Further. | LD International with MSM Unify">
+<meta property="og:description" content="Start online from home with LD International. Check your eligibility today.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -125,6 +125,27 @@ nav{position:fixed;top:.9rem;left:0;right:0;z-index:var(--z-nav);display:flex;ju
 .ok h3{font-size:1.8rem;margin:1rem 0 .6rem}
 .tick{width:60px;height:60px;border-radius:50%;margin:auto;display:grid;place-items:center;background:rgba(240,84,9,.14);box-shadow:inset 0 0 0 1px rgba(240,84,9,.6);color:var(--ldi-soft)}
 .pv{font-size:.72rem;color:var(--grey);margin-top:1rem}
+
+.roll{margin-top:1rem;font-size:.82rem;color:var(--grey);max-width:44ch}
+.radios,.minor{border:0;min-width:0}
+.radios legend{font-size:.78rem;color:#cfcfcf;font-weight:400;margin-bottom:.4rem}
+.seg{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:.5rem}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.f .seg span{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);font-size:.9rem;text-align:center;transition:background .4s var(--ease),color .4s var(--ease);pointer-events:none}
+.f .seg input:checked+span{background:var(--ldi);color:var(--btn-ink);font-weight:600}
+.f .seg input:focus-visible+span{outline:2px solid var(--ldi-soft);outline-offset:2px}
+.minor{margin-top:1.2rem;padding:1rem;border-radius:var(--r-input);background:rgba(240,84,9,.08);box-shadow:inset 0 0 0 1px rgba(240,84,9,.35)}
+.minor legend{float:left;width:100%;font-size:.85rem;color:#ffe0d0;font-weight:500;margin-bottom:.8rem}
+.minor .fg{clear:both}
+
+/* webinar */
+.wgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.webinar .ctas{margin-top:2rem}
+.when h3{font-size:1.5rem}.when>p{color:var(--grey);font-size:.9rem;margin-top:.3rem}
+.when dl{margin-top:1.4rem;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.4rem}
+.when dt{font-size:.75rem;color:var(--grey)}.when dd{font-family:var(--display);font-weight:700;font-size:1.3rem}
+@media (max-width:900px){.wgrid{grid-template-columns:1fr}}
 
 /* how it works */
 .how .jgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,6rem)}
@@ -252,12 +273,12 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
 
 <nav aria-label="Primary">
   <div class="pill">
-    <a class="plate" href="#top" aria-label="LD Training and MSM Unify">
-      <img class="logo" src="img/ldt-logo.png" alt="LD Training" width="389" height="128">
+    <a class="plate" href="#top" aria-label="LD International and MSM Unify">
+      <img class="logo" src="img/ldt-logo.png" alt="LD International" width="389" height="128">
       <span class="vd"></span>
       <img class="logo m" src="img/msmunify-logo.png" alt="MSM Unify" width="300" height="94">
     </a>
-    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#faq">FAQ</a></div>
+    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#webinar" id="webinar-link">Webinar</a><a href="#faq">FAQ</a></div>
     <a class="btn mag" href="#apply" data-track="nav_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
   </div>
 </nav>
@@ -271,10 +292,11 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
 
   <div class="wrap hgrid">
     <div>
-      <span class="eyebrow rv">Applications open 5 October</span>
+      <span class="eyebrow rv">January start: applications closing December</span>
       <h1 class="rv" style="--d:1"><span>Start Here.</span><span class="accent">Go Further.</span></h1>
-      <p class="sub rv" style="--d:2" id="sub">Big plans. No packing, yet. Begin online with LDI, with potential progression to a UK university.</p>
+      <p class="sub rv" style="--d:2" id="sub">Big plans. No packing, yet. Potential UK progression, subject to academic and English language requirements.</p>
       <p class="alt rv" style="--d:3"><a class="link" id="wa-hero" href="#" target="_blank" rel="noopener" data-track="wa_hero">Prefer to talk? Message MSM Unify on WhatsApp</a></p>
+      <p class="roll rv" style="--d:4">Applying later? Admissions are rolling, with the next unit starting in February.</p>
     </div>
 
     <div class="card rv" style="--d:2" id="apply">
@@ -282,9 +304,26 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
         <h2>Check your eligibility</h2>
         <p class="hint">Three short steps. A counsellor replies with your next step.</p>
         <div class="bar"><i id="prog"></i></div>
-        <div class="stepl"><span id="stepname">About you</span><span id="stepnum">Step 1 of 3</span></div>
+        <div class="stepl"><span id="stepname">Your fit</span><span id="stepnum">Step 1 of 3</span></div>
 
         <div class="pane on" data-step="1">
+          <div class="fg">
+            <div class="f full"><label for="pr">Programme interest</label>
+              <select id="pr" name="programme" required><option value="">Select</option><option>Business and Management</option><option>Accounting and Finance</option><option>Not sure yet</option><option value="other">Something else, for example medicine, nursing or engineering</option></select></div>
+            <fieldset class="f full radios"><legend>Happy to start online from home for the first year?</legend>
+              <div class="seg">
+                <label><input type="radio" name="study_mode" value="Yes" required><span>Yes</span></label>
+                <label><input type="radio" name="study_mode" value="No"><span>No</span></label>
+                <label><input type="radio" name="study_mode" value="Tell me more"><span>Tell me more</span></label>
+              </div></fieldset>
+            <div class="f"><label for="co">Country of residence</label>
+              <select id="co" name="Country" required><option value="">Select</option><option>India</option><option>Pakistan</option><option>Sri Lanka</option><option>United Arab Emirates</option><option>Nigeria</option><option>Ghana</option><option>Nepal</option><option>Other</option></select></div>
+            <div class="f"><label for="ag">Age band</label>
+              <select id="ag" name="age" required><option value="">Select</option><option>16 to 17</option><option>18 to 24</option><option>25 to 34</option><option>35 and over</option></select></div>
+          </div>
+        </div>
+
+        <div class="pane" data-step="2">
           <div class="fg">
             <div class="f"><label for="fn">First name</label><input id="fn" name="First_Name" required autocomplete="given-name"></div>
             <div class="f"><label for="ln">Last name</label><input id="ln" name="Last_Name" required autocomplete="family-name"></div>
@@ -296,18 +335,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
                 </select>
                 <input name="Phone" type="tel" inputmode="tel" required autocomplete="tel-national" aria-labelledby="phl">
               </div></div>
-          </div>
-        </div>
-
-        <div class="pane" data-step="2">
-          <div class="fg">
-            <div class="f"><label for="co">Country of residence</label>
-              <select id="co" name="Country" required><option value="">Select</option><option>India</option><option>Pakistan</option><option>Sri Lanka</option><option>United Arab Emirates</option><option>Nigeria</option><option>Ghana</option><option>Nepal</option><option>Other</option></select></div>
-            <div class="f"><label for="ci">City</label><input id="ci" name="City" required autocomplete="address-level2"></div>
-            <div class="f full"><label for="pr">Programme interest</label>
-              <select id="pr" name="programme" required><option value="">Select</option><option>Business and Management</option><option>Accounting and Finance</option><option>Not sure yet</option></select></div>
-            <div class="f full"><label for="ag">Age band</label>
-              <select id="ag" name="age" required><option value="">Select</option><option>16 to 17</option><option>18 to 24</option><option>25 to 34</option><option>35 and over</option></select></div>
+            <div class="f full"><label for="ci">City</label><input id="ci" name="City" required autocomplete="address-level2"></div>
           </div>
         </div>
 
@@ -315,14 +343,25 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
           <div class="fg">
             <div class="f"><label for="hq">Highest qualification</label>
               <select id="hq" name="qualification" required><option value="">Select</option><option>Secondary school (in progress)</option><option>Secondary school (completed)</option><option>Diploma or foundation</option><option>Undergraduate degree</option><option>Postgraduate degree</option></select></div>
-            <div class="f"><label for="cy">Year completed</label><input id="cy" name="year" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="2025" required></div>
+            <div class="f"><label for="cy">Year completed</label><input id="cy" name="year" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="2026" required></div>
             <div class="f"><label for="en">English test status</label>
               <select id="en" name="english" required><option value="">Select</option><option>Test completed</option><option>Test booked</option><option>Not taken yet</option><option>Not sure what is needed</option></select></div>
-            <div class="f"><label for="in">Preferred intake</label>
-              <select id="in" name="intake" required><option value="">Select</option><option>As soon as possible</option><option>Within 3 to 6 months</option><option>Just exploring</option></select></div>
+            <div class="f"><label for="in">Preferred start</label>
+              <select id="in" name="intake" required><option value="">Select</option><option>January 2027</option><option>February 2027</option><option>Later in 2027</option><option>Just exploring</option></select></div>
+            <div class="f full"><label for="bu">How would you fund your studies?</label>
+              <select id="bu" name="budget_band" required><option value="">Select</option><option>Funds ready for the first year</option><option>I would need to pay in stages</option><option>Tight budget, I need the most affordable route</option><option>I need funding or a sponsor first</option><option>Not sure yet, still discussing with family</option></select></div>
             <div class="f full"><label for="ch">Best way to reach you</label>
               <select id="ch" name="channel" required><option value="">Select</option><option>WhatsApp</option><option>Phone call</option><option>Email</option></select></div>
           </div>
+          <fieldset class="minor" id="minor" hidden disabled>
+            <legend>You are under 18, so we need a parent or guardian</legend>
+            <div class="fg">
+              <div class="f full"><label for="pn">Parent or guardian name</label><input id="pn" name="parent_name" required></div>
+              <div class="f"><label for="pp">Their phone, with country code</label><input id="pp" name="parent_phone" type="tel" inputmode="tel" required></div>
+              <div class="f"><label for="pe">Their email</label><input id="pe" name="parent_email" type="email" required></div>
+            </div>
+            <label class="consent"><input type="checkbox" name="parent_consent" required><span>I am this student's parent or legal guardian. I agree to this enquiry, and I want MSM Unify to speak with me before contacting the student about it.</span></label>
+          </fieldset>
           <label class="consent"><input type="checkbox" name="consent" required><span>I agree that MSM Unify and LD International may contact me about this programme by phone, WhatsApp and email, and store my details for that purpose.</span></label>
         </div>
 
@@ -332,14 +371,21 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
           <button class="btn mag" type="button" id="next">Continue <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>
           <button class="btn mag" type="submit" id="go" hidden>Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></button>
         </div>
-        <p class="err" id="err" role="alert">Something went wrong sending your details. Please try again in a moment.</p>
+        <p class="err" id="err" role="alert"><span id="errtext">Something went wrong sending your details. Please try again in a moment.</span> <a class="link" id="wa-err" href="#" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
         <p class="fine">Potential progression to a UK university is subject to the relevant academic and English language requirements.</p>
       </form>
+
+      <div class="ok" id="exit" role="status" tabindex="-1">
+        <h3>Thank you for asking.</h3>
+        <p class="lead" id="exittext" style="margin:.4rem auto 1.4rem"></p>
+        <a class="btn" href="https://www.msmunify.com" data-track="exit_msm">Explore MSM Unify <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="pv">We have not saved your answers. <button class="back" type="button" id="exitback">Change my answer</button></p>
+      </div>
 
       <div class="ok" id="ok" role="status" tabindex="-1">
         <div class="tick"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
         <h3>You are on your way.</h3>
-        <p class="lead" style="margin:.4rem auto 1.4rem">An MSM Unify counsellor will contact you through your chosen channel. Want an answer sooner?</p>
+        <p class="lead" id="oktext" style="margin:.4rem auto 1.4rem">An MSM Unify counsellor will contact you through your chosen channel. Want an answer sooner?</p>
         <a class="btn" id="wa-ok" href="#" target="_blank" rel="noopener" data-track="wa_success">Message us on WhatsApp <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
         <p class="pv" id="pv" hidden>Preview mode: lead capture is not connected, so nothing was sent.</p>
       </div>
@@ -359,7 +405,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
       <div class="rail"><i></i></div>
       <article class="spot step rv"><div class="big">01</div><h3>Start online, from where you are</h3><p>Begin your Business and Management or Accounting and Finance pathway online. Build academic momentum now, without relocating and without losing a semester.</p></article>
       <article class="spot step rv"><div class="big">02</div><h3>Study with real support</h3><p>Online should never mean alone. Expect teaching, structure and guidance from enquiry to application, with an MSM Unify counsellor beside you.</p></article>
-      <article class="spot step rv"><div class="big">03</div><h3>Progress with clarity</h3><p>When you meet the academic and English language requirements, you have the potential to progress to a UK university. We explain exactly what that involves before you apply.</p></article>
+      <article class="spot step rv"><div class="big">03</div><h3>Know what comes next</h3><p>Potential progression to a UK university is subject to the relevant academic and English language requirements. We explain what that involves before you apply.</p></article>
     </div>
   </div>
 </section>
@@ -382,15 +428,33 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
           <span class="btn" style="margin-top:1.3rem">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></span></div>
       </article>
     </div>
-    <p class="later rv">Postgraduate and MBA pathways follow. Register your interest and we will keep you informed.</p>
+    <p class="later rv">More pathways follow. Register your interest and we will keep you informed.</p>
+  </div>
+</section>
+
+<section class="webinar" id="webinar">
+  <div class="wrap wgrid">
+    <div>
+      <h2 class="rv">Careers That Travel.</h2>
+      <p class="lead rv" style="--d:1">A free live session on skills and study choices for a global career. Academic, careers and admissions colleagues from LD International, hosted by MSM Unify.</p>
+      <div class="ctas rv" style="--d:2">
+        <a class="btn mag" id="webinar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register">Reserve my webinar place <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
+      </div>
+      <p class="muted rv" style="--d:3;margin-top:1rem;font-size:.82rem" id="webinar-note">Registration is separate from the eligibility form. The session is recorded.</p>
+    </div>
+    <div class="spot when rv" style="--d:1">
+      <h3>Thursday 3 December 2026</h3>
+      <p>45 minutes, live online</p>
+      <dl><div><dt>Lagos</dt><dd>14:00</dd></div><div><dt>Nairobi</dt><dd>16:00</dd></div><div><dt>Karachi</dt><dd>18:00</dd></div><div><dt>Delhi and Colombo</dt><dd>18:30</dd></div><div><dt>Kathmandu</dt><dd>18:45</dd></div><div><dt>UTC</dt><dd>13:00</dd></div></dl>
+    </div>
   </div>
 </section>
 
 <section class="band" id="band">
   <div class="bg"><img src="img/campus.jpg" alt="A UK university quad at sunset seen through a study window" loading="lazy" width="1800" height="771"></div>
   <div class="wrap">
-    <h2 id="statement">Potential progression to a UK university, when you are ready and eligible.</h2>
-    <p class="fine rv">Potential progression is subject to the relevant academic and English language requirements. We never promise admission, a visa or a job.</p>
+    <h2 id="statement">Potential progression to a UK university, subject to academic and English language requirements.</h2>
+    <p class="fine rv">We never promise admission, a visa or a job.</p>
   </div>
 </section>
 
@@ -400,7 +464,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
     <h2 class="rv" style="--d:1">Requirements, in plain language.</h2>
     <div class="bento">
       <article class="spot b1 rv">
-        <h3>Entry and potential progression conditions</h3>
+        <h3>Entry conditions</h3>
         <p>Admission is assessed against the programme requirements. Potential progression to a UK university depends on meeting the relevant academic and English language requirements.</p>
         <ul class="check"><li>Your highest qualification and completion year</li><li>Your English language test status</li><li>Your preferred intake and study commitment</li></ul>
         <div class="note">Exact requirements depend on your country and qualification. Share your details and a counsellor confirms them in one conversation.</div>
@@ -415,7 +479,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
       </article>
       <article class="spot b4 rv" style="--d:1">
         <h3>A learning format built around your week</h3>
-        <p>The starting stage is delivered online, so you can begin from home. We share the schedule, learning commitment and potential progression details for your chosen programme before you apply.</p>
+        <p>The starting stage is delivered online, so you can begin from home. We share the schedule and learning commitment for your chosen programme before you apply.</p>
       </article>
     </div>
   </div>
@@ -426,14 +490,14 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
     <div>
       <h2 class="rv">Who is behind this.</h2>
       <div class="who rv" style="--d:1">
-        <div><h3>LD International</h3><p>The education proposition. LDI leads the programme, the academic standards and the framework for potential progression to the UK.</p></div>
+        <div><h3>LD International</h3><p>The education proposition. LD International leads the programme and the academic standards.</p></div>
         <div><h3>MSM Unify</h3><p>Your recruitment and application support partner. MSM Unify counsellors help you understand the route and move from enquiry to application.</p></div>
       </div>
     </div>
     <div class="rv" style="--d:1">
       <details open><summary>Is admission guaranteed?<i></i></summary><p>No. Admission is assessed against the programme requirements. Share your details and we will help you understand the eligibility steps.</p></details>
-      <details><summary>Will I definitely progress to the UK?<i></i></summary><p>Potential progression is subject to the relevant academic and English language requirements. We can explain the route and what you would need to achieve.</p></details>
-      <details><summary>Is it fully online?<i></i></summary><p>The starting stage is delivered online. We can share the learning format, schedule and potential progression details for your chosen programme.</p></details>
+      <details><summary>Is potential UK progression guaranteed?<i></i></summary><p>No. Potential progression to a UK university is subject to the relevant academic and English language requirements. We can explain the route and what you would need to achieve.</p></details>
+      <details><summary>Is it fully online?<i></i></summary><p>The starting stage is delivered online. We can share the learning format and schedule for your chosen programme.</p></details>
       <details><summary>How much does it cost?<i></i></summary><p>We will share the verified tuition and any applicable fees clearly before you apply. Send us your country and programme interest for the correct information.</p></details>
       <details><summary>Can I work while studying?<i></i></summary><p>That depends on your schedule and circumstances. We can explain the learning commitment so you can judge whether it fits your week.</p></details>
     </div>
@@ -443,7 +507,7 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
 <section class="final">
   <div class="wrap">
     <h2 class="rv">Someday is not an intake.</h2>
-    <p class="lead rv" style="--d:1">Applications are open. Check the requirements and take the first clear step while the window is open.</p>
+    <p class="lead rv" style="--d:1">Applications for the January start close in December. Admissions then continue on a rolling basis for the February unit.</p>
     <div class="ctas rv" style="--d:2">
       <a class="btn mag" href="#apply" data-track="final_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
       <a class="btn ghost" id="wa-final" href="#" target="_blank" rel="noopener" data-track="wa_final">Chat on WhatsApp <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
@@ -454,32 +518,33 @@ footer{padding:3.5rem 0 4rem;border-top:1px solid var(--line);font-size:.85rem;c
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div><span class="plate" style="display:inline-flex"><img class="logo" src="img/ldt-logo.png" alt="LD Training" width="389" height="128" loading="lazy"><span class="vd"></span><img class="logo m" src="img/msmunify-logo.png" alt="MSM Unify" width="300" height="94" loading="lazy"></span><p style="margin-top:1rem;max-width:34ch">Global Education, Building Careers.</p></div>
+      <div><span class="plate" style="display:inline-flex"><img class="logo" src="img/ldt-logo.png" alt="LD International" width="389" height="128" loading="lazy"><span class="vd"></span><img class="logo m" src="img/msmunify-logo.png" alt="MSM Unify" width="300" height="94" loading="lazy"></span><p style="margin-top:1rem;max-width:34ch">Global Education, Building Careers.</p></div>
       <div><h4>Talk to MSM Unify</h4><a href="tel:+9118005700174">1800 5700 174 (India toll-free)</a><a id="wa-foot" href="#" target="_blank" rel="noopener">WhatsApp +91 75730 00329</a><a href="mailto:support@msmunify.com">support@msmunify.com</a></div>
       <div><h4>Online</h4><a href="https://www.msmunify.com" target="_blank" rel="noopener">www.msmunify.com</a><a href="https://www.msmunify.com/contact-us/" target="_blank" rel="noopener">All contact details</a></div>
     </div>
-    <p class="legal">LD International programmes, with application support from MSM Unify. Potential progression to a UK university is subject to the relevant academic and English language requirements. Programme details, tuition and intakes are confirmed by LDI before you apply.</p>
+    <p class="legal">LD International programmes, with application support from MSM Unify. Potential progression to a UK university is subject to the relevant academic and English language requirements. Programme details, tuition and intakes are confirmed by LD International before you apply.</p>
   </div>
 </footer>
 
 <div class="stick" id="stick"><a class="btn" href="#apply" data-track="sticky_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a></div>
 
 <script>
-/* ============ CONFIG: set before launch ============ */
+/* ============ CONFIG ============ */
 const CONFIG = {
-  ZOHO_ACTION: "",              // Zoho Web-to-Lead action URL, e.g. https://crm.zoho.com/crm/WebToLeadForm
-  ZOHO_XNQSJSDP: "",            // hidden field xnQsjsdp from the Zoho form
-  ZOHO_XMIWTLD: "",             // hidden field xmIwtLD from the Zoho form
-  ZOHO_ACTIONTYPE: "TGVhZHM=",  // base64 for "Leads"
-  LEAD_SOURCE: "",              // optional: existing Lead Source picklist value
-  COMPANY: "LDI Landing Page",
-  WHATSAPP_NUMBER: "917573000329",   // MSM Unify business WhatsApp, as published on msmunify.com
-  WHATSAPP_TEXT: "Hi, I would like to check my eligibility for the LDI online pathway with potential UK progression."
+  API_URL: "/wp-json/ldi/v1/lead",     // WordPress endpoint on msmunify.com, which writes to Zoho
+  WEBINAR_REG_URL: "",                 // Zoom registration link. Until set, registration goes through WhatsApp
+  WEBINAR_ENDS: "2026-12-03T13:45:00Z",
+  WHATSAPP_NUMBER: "917573000329",
+  WHATSAPP_TEXT: "Hi, I would like to check my eligibility for the LD International online pathway.",
+  WEBINAR_TEXT: "Hi, please register me for the Careers That Travel webinar on 3 December.",
+  AFRICA_TEAM: ["Nigeria","Ghana"]     // routed to the Africa team under Global Sales, not the B2C queue
 };
+/* leads are only sent from msmunify.com; every other host is a review copy */
+const LIVE = /(^|\.)msmunify\.com$/.test(location.hostname);
 
 const DOORS = {
   india:["Do not put your future on pause.","India","+91"],
-  pakistan:["Your potential UK direction can begin from your own desk.","Pakistan","+92"],
+  pakistan:["A bigger direction can begin from your own desk.","Pakistan","+92"],
   srilanka:["Keep moving forward without waiting for the perfect moment.","Sri Lanka","+94"],
   uae:["Built in the UAE. Ready for what is next.","United Arab Emirates","+971"],
   nigeria:["Your drive already travels. Give it a direction.","Nigeria","+234"],
@@ -488,14 +553,18 @@ const DOORS = {
 };
 const q = new URLSearchParams(location.search), mk = (q.get('m')||'').toLowerCase();
 if (DOORS[mk]) {
-  document.getElementById('sub').textContent = DOORS[mk][0] + " Begin online with LDI, with potential progression to a UK university.";
+  document.getElementById('sub').textContent = DOORS[mk][0] + " Potential UK progression, subject to academic and English language requirements.";
   document.getElementById('co').value = DOORS[mk][1];
   document.querySelector('[name=dial]').value = DOORS[mk][2];
 }
 
 /* whatsapp links */
-const wa = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(CONFIG.WHATSAPP_TEXT)}`;
-['wa-hero','wa-ok','wa-final','wa-foot'].forEach(id=>{const a=document.getElementById(id);if(a)a.href=wa});
+const waLink = t => `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
+['wa-hero','wa-ok','wa-final','wa-foot','wa-err'].forEach(id=>{const a=document.getElementById(id);if(a)a.href=waLink(CONFIG.WHATSAPP_TEXT)});
+
+/* webinar: own registration route, hidden once the session is over */
+document.getElementById('webinar-reg').href = CONFIG.WEBINAR_REG_URL || waLink(CONFIG.WEBINAR_TEXT);
+if (Date.now() > Date.parse(CONFIG.WEBINAR_ENDS)) ['webinar','webinar-link'].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -521,7 +590,7 @@ if (!reduce && matchMedia('(hover:hover) and (pointer:fine)').matches){
 
 /* programme cards set the form and scroll to it */
 document.querySelectorAll('.pc').forEach(c=>{
-  const go=()=>{document.getElementById('pr').value=c.dataset.prog;document.getElementById('apply').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});setTimeout(()=>document.getElementById('fn').focus({preventScroll:true}),600)};
+  const go=()=>{document.getElementById('pr').value=c.dataset.prog;show(0);document.getElementById('apply').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});setTimeout(()=>document.querySelector('[name=study_mode]').focus({preventScroll:true}),600)};
   c.addEventListener('click',go);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});
 });
 
@@ -531,46 +600,86 @@ new IntersectionObserver(es=>es.forEach(e=>stick.classList.toggle('show',!e.isIn
 
 /* 3-step form */
 const form=document.getElementById('lead'),panes=[...form.querySelectorAll('.pane')],next=document.getElementById('next'),back=document.getElementById('back'),go=document.getElementById('go');
-const names=['About you','Your plans','Your background'];let step=0;
+const exitBox=document.getElementById('exit'),minor=document.getElementById('minor'),phone=form.querySelector('[name=Phone]');
+const names=['Your fit','About you','Your background'];let step=0;
+const track=o=>{window.dataLayer=window.dataLayer||[];window.dataLayer.push(o)};
 function show(i){step=i;panes.forEach((p,k)=>p.classList.toggle('on',k===i));
   document.getElementById('prog').style.setProperty('--p',(i+1)/3);
   document.getElementById('stepname').textContent=names[i];document.getElementById('stepnum').textContent=`Step ${i+1} of 3`;
   back.hidden=i===0;next.hidden=i===2;go.hidden=i!==2;}
-function valid(){const fs=[...panes[step].querySelectorAll('input,select')];for(const f of fs){if(!f.checkValidity()){f.reportValidity();return false}}return true}
-next.addEventListener('click',()=>{if(valid())show(step+1)});
+function valid(){
+  const digits=phone.value.replace(/\D/g,'').replace(/^0+/,'');
+  phone.setCustomValidity(phone.value && digits.length<7 ? 'Please enter your full mobile number.' : '');
+  for(const f of panes[step].querySelectorAll('input,select')){if(f.willValidate&&!f.checkValidity()){f.reportValidity();return false}}
+  return true}
+phone.addEventListener('input',()=>phone.setCustomValidity(''));
+
+/* under 18: parent or guardian details and consent become required */
+const age=document.getElementById('ag');
+const syncAge=()=>{const u=age.value==='16 to 17';minor.hidden=!u;minor.disabled=!u};
+age.addEventListener('change',syncAge);syncAge();
+
+/* polite exit: no network call, nothing stored, no CRM record */
+function exitReason(){
+  if(form.programme.value==='other') return 'field';
+  if(form.study_mode.value==='No') return 'study_mode';
+  return ''}
+function showExit(r){
+  document.getElementById('exittext').textContent = r==='field'
+    ? 'LD International does not offer that field, so we will not ask for your details. You can explore other study options on MSM Unify.'
+    : 'This programme begins online from home, so it is not the right fit if you would rather not start that way. You can explore other study options on MSM Unify.';
+  form.hidden=true;exitBox.classList.add('show');exitBox.focus();track({event:'ldi_exit',reason:r})}
+document.getElementById('exitback').addEventListener('click',()=>{exitBox.classList.remove('show');form.hidden=false;show(0)});
+
+next.addEventListener('click',()=>{if(!valid())return;if(step===0&&exitReason()){showExit(exitReason());return}show(step+1)});
 back.addEventListener('click',()=>show(step-1));
 form.addEventListener('keydown',e=>{if(e.key==='Enter'&&step<2&&e.target.tagName!=='BUTTON'){e.preventDefault();next.click()}});
 
-const utm={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'].forEach(k=>{const v=q.get(k);if(v){utm[k]=v;try{sessionStorage.setItem(k,v)}catch(e){}}else{try{const s=sessionStorage.getItem(k);if(s)utm[k]=s}catch(e){}}});
-const err=document.getElementById('err');
+/* source tracking: latest tagged visit, kept for 30 days so it survives reloads and return visits */
+const KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'];
+let utm={};KEYS.forEach(k=>{const v=q.get(k);if(v)utm[k]=v});
+try{
+  if(Object.keys(utm).length) localStorage.setItem('ldi_src',JSON.stringify({t:Date.now(),utm}));
+  else{const s=JSON.parse(localStorage.getItem('ldi_src')||'null');if(s&&Date.now()-s.t<2592e6)utm=s.utm}
+}catch(e){}
+
+const err=document.getElementById('err'),errText=document.getElementById('errtext');
 
 form.addEventListener('submit',async ev=>{
   ev.preventDefault();err.classList.remove('show');
   if(form.website.value)return;
+  if(exitReason()){showExit(exitReason());return}
   if(!valid())return;
   const d=Object.fromEntries(new FormData(form));
-  const phone=d.dial+String(d.Phone).replace(/[^\d]/g,'').replace(/^0+/,'');
-  const desc=[
-    '[LDI Online UK Pathway landing page]','Enquirer: Student',`Programme interest: ${d.programme}`,`Age band: ${d.age}`,
-    `Highest qualification: ${d.qualification} (${d.year})`,`Preferred intake: ${d.intake}`,`English test status: ${d.english}`,`Preferred channel: ${d.channel}`,
-    `Market link: ${mk||'none'}`,'Consent: yes (MSM Unify and LDI)',
-    `UTM: ${Object.entries(utm).map(([k,v])=>k+'='+v).join(', ')||'none'}`
-  ].join('\n');
-  const body=new URLSearchParams({
-    xnQsjsdp:CONFIG.ZOHO_XNQSJSDP,xmIwtLD:CONFIG.ZOHO_XMIWTLD,actionType:CONFIG.ZOHO_ACTIONTYPE,
-    'First Name':d.First_Name,'Last Name':d.Last_Name,Email:d.Email,Phone:phone,Country:d.Country,City:d.City,
-    Company:CONFIG.COMPANY,Description:desc,Original_Lead_Source:'LDI Landing Page',
-    Original_Traffic_Source:[utm.utm_source,utm.utm_medium,utm.utm_campaign].filter(Boolean).join(' / ')||'Direct'
-  });
-  if(CONFIG.LEAD_SOURCE)body.set('Lead Source',CONFIG.LEAD_SOURCE);
-  const live=CONFIG.ZOHO_ACTION&&CONFIG.ZOHO_XNQSJSDP&&CONFIG.ZOHO_XMIWTLD;
+  const under18=d.age==='16 to 17';
+  const route=CONFIG.AFRICA_TEAM.includes(d.Country)?'Africa team (Global Sales)':'Counsellor queue';
+  /* The endpoint currently stores only the original fields. Qualifiers are also appended to
+     "Preferred channel" so they reach the Zoho description until the endpoint maps the new keys. */
+  const tags=[d.channel,`Study mode: ${d.study_mode}`,`Budget: ${d.budget_band}`,`Route: ${route}`];
+  if(d.study_mode==='Tell me more') tags.push('ACTION: counsellor explainer on the online first year');
+  if(under18) tags.push(`UNDER 18, contact parent first: ${d.parent_name}, ${d.parent_phone}, ${d.parent_email} (parent consent given on form)`);
+  const payload={
+    First_Name:d.First_Name,Last_Name:d.Last_Name,Email:d.Email,
+    Phone:d.dial+String(d.Phone).replace(/\D/g,'').replace(/^0+/,''),
+    Country:d.Country,City:d.City,programme:d.programme,age:d.age,qualification:d.qualification,year:d.year,
+    english:d.english,intake:d.intake,channel:tags.join(' | '),consent:!!d.consent,website:d.website||'',market:mk||'none',
+    study_mode:d.study_mode,budget_band:d.budget_band,route,contact_channel:d.channel,
+    parent_name:d.parent_name||'',parent_phone:d.parent_phone||'',parent_email:d.parent_email||'',parent_consent:!!d.parent_consent
+  };
+  KEYS.forEach(k=>payload[k]=utm[k]||'');
   go.disabled=true;
   try{
-    if(live){await fetch(CONFIG.ZOHO_ACTION,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body})}
-    else{console.info('[preview] Lead payload not sent:',Object.fromEntries(body));document.getElementById('pv').hidden=false}
-    window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'ldi_lead_submit',market:mk||'none',programme:d.programme});
+    if(LIVE){
+      const res=await fetch(CONFIG.API_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+      const out=await res.json().catch(()=>({}));
+      if(!res.ok||!out.success){const e=new Error('submit failed');e.duplicate=JSON.stringify(out).includes('DUPLICATE_DATA');throw e}
+    }else{console.info('[preview] Lead payload not sent:',payload);document.getElementById('pv').hidden=false}
+    if(under18) document.getElementById('oktext').textContent='An MSM Unify counsellor will contact your parent or guardian first, then speak with you together.';
+    track({event:'ldi_lead_submit',market:mk||'none',programme:d.programme,route});
     form.hidden=true;const ok=document.getElementById('ok');ok.classList.add('show');ok.focus();
-  }catch(e){err.classList.add('show');go.disabled=false}
+  }catch(e){
+    errText.textContent=e.duplicate?'It looks like we already have this number. Message us and a counsellor will pick up your enquiry.':'Something went wrong sending your details. Please try again in a moment.';
+    err.classList.add('show');go.disabled=false}
 });
 
 document.addEventListener('click',e=>{const t=e.target.closest('[data-track]');if(t){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'ldi_cta',cta:t.dataset.track})}});

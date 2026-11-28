@@ -14,12 +14,16 @@ Co-branded landing page for LD International (LDI) with application support from
 - `build.py` - regenerates `index.html` from `index.src.html` and fails if an em or en dash is present.
 - `vercel.json`, `robots.txt` - noindex settings used while the page is in review. Remove them when the page goes live for search.
 
-## Connect lead capture to Zoho CRM
-Edit the `CONFIG` block at the bottom of `index.src.html`:
-- `ZOHO_ACTION`, `ZOHO_XNQSJSDP`, `ZOHO_XMIWTLD` come from a Zoho Web-to-Lead form. Do not commit them to a public repo.
-- Leave them blank to run in preview mode (nothing is sent).
+## Lead capture
+Leads are sent only from msmunify.com, as JSON to `/wp-json/ldi/v1/lead`, which writes to Zoho CRM. Every other host is a review copy and sends nothing. Settings are in the `CONFIG` block at the bottom of `index.src.html`.
 
-Market links: `?m=india|pakistan|srilanka|uae|nigeria|ghana|nepal` swaps the hero line and pre-fills country and dial code. UTM parameters are captured into the lead description.
+- "Something else" as programme, or "No" to starting online, shows a polite exit. Nothing is sent or stored.
+- Study mode, budget band, route and under-18 guardian details are sent as new keys and, until the endpoint maps them, also appended to "Preferred channel".
+- Nigeria and Ghana are tagged for the Africa team.
+- Ages 16 to 17 require parent or guardian details and consent.
+- `WEBINAR_REG_URL`: set the Zoom registration link. Until then the webinar button opens WhatsApp. The block hides after the session.
+
+Market links: `?m=india|pakistan|srilanka|uae|nigeria|ghana|nepal`. UTM parameters are kept for 30 days and sent with the lead.
 
 ## Notes
 - Logos belong to their owners. LD Training's brand guidelines require written consent for logo use.
