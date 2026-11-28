@@ -23,7 +23,7 @@ Leads are sent only from msmunify.com, as JSON to `/wp-json/ldi/v1/lead`, which 
 - Ages 16 to 17 require parent or guardian details and consent.
 - `WEBINAR_REG_URL`: set the Zoom registration link. Until then both Register Now buttons open WhatsApp. The top bar and webinar block hide after the session.
 - `APPLY_BY`: after 1 December 2026 the page switches to the February unit by itself.
-- `SHOW_UNIVERSITIES`: off until LD Training approves the university names in writing. Review copies can preview with `?show=universities`.
+- University logos are in `img/uni-*`. They belong to the universities: get written approval before publishing on production.
 - Fees and entry requirements follow ldtraining.ac.uk and the LD Training recruitment deck (November 2026). Check both before changing them.
 
 Market links: `?m=india|pakistan|srilanka|uae|nigeria|ghana|nepal`. UTM parameters are kept for 30 days and sent with the lead.

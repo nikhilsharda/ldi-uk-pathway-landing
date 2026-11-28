@@ -300,9 +300,9 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 .pick{max-width:22rem;margin-top:2rem}
 .unis{background:var(--ink-2)}
 .ulist{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
-.ulist li{padding:1.4rem;border-radius:var(--r-card);background:var(--ink-3);box-shadow:inset 0 0 0 1px var(--line);font-family:var(--display);font-weight:700;line-height:1.3}
-.ulist small{display:block;font-family:var(--body);font-weight:300;color:var(--grey);margin-top:.4rem}
-.pending{display:inline-block;margin-bottom:1rem;padding:.35rem .8rem;border-radius:999px;background:#fff3cd;color:#533f03;font-size:.78rem;font-weight:600}
+.ulist .lg{display:flex;align-items:center;justify-content:center;height:140px;padding:1.4rem;border-radius:var(--r-card);background:#fff}
+.ulist .lg img{max-width:100%;max-height:92px;width:auto;height:auto;object-fit:contain}
+.ulist small{display:block;color:var(--grey);margin-top:.6rem;font-size:.82rem;text-align:center}
 @media (max-width:900px){.reqgrid,.facts{grid-template-columns:1fr}.ulist{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.tbl{font-size:.85rem}.tbl th,.tbl td{padding:.8rem .4rem}.tbl td.money{font-size:1.05rem}.ulist{grid-template-columns:1fr}}
 </style>
@@ -501,12 +501,16 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
   </div>
 </section>
 
-<section class="unis" id="universities" hidden>
+<section class="unis" id="universities">
   <div class="wrap">
-    <span class="pending" id="uni-pending" hidden>Review only: awaiting LD Training's written approval</span>
     <h2>Where your pathway could lead.</h2>
     <p class="lead">Selected UK destination universities listed by LD Training. Potential progression is subject to academic and English language requirements, and each university makes its own admission decision.</p>
-    <ul class="ulist" id="ulist"></ul>
+    <ul class="ulist">
+      <li class="rv" style="--d:0"><span class="lg"><img src="img/uni-bangor.png" alt="Bangor University" loading="lazy" width="640" height="181"></span><small>North Wales</small></li>
+      <li class="rv" style="--d:1"><span class="lg"><img src="img/uni-dmu.png" alt="De Montfort University" loading="lazy" width="681" height="293"></span><small>Leicester</small></li>
+      <li class="rv" style="--d:2"><span class="lg"><img src="img/uni-herts.svg" alt="University of Hertfordshire" loading="lazy" width="426" height="77"></span><small>Hatfield</small></li>
+      <li class="rv" style="--d:3"><span class="lg"><img src="img/uni-staffs.png" alt="University of Staffordshire" loading="lazy" width="800" height="239"></span><small>Stoke-on-Trent</small></li>
+    </ul>
   </div>
 </section>
 
@@ -626,7 +630,6 @@ const CONFIG = {
   WEBINAR_REG_URL: "",                 // Zoom registration link. Until set, registration goes through WhatsApp
   WEBINAR_ENDS: "2026-12-03T13:45:00Z",
   APPLY_BY: "2026-12-01T23:59:59Z",    // January 2027 application deadline given by LD Training
-  SHOW_UNIVERSITIES: false,            // set true only after LD Training approves the names in writing
   WHATSAPP_NUMBER: "917573000329",
   WHATSAPP_TEXT: "Hi, I would like to check my eligibility for the LD International online pathway.",
   WEBINAR_TEXT: "Hi, please register me for the Careers That Travel webinar on 3 December.",
@@ -689,13 +692,6 @@ rc.addEventListener('change',()=>showReqs(rc.value));
 document.getElementById('co').addEventListener('change',e=>showReqs(e.target.value));
 showReqs(document.getElementById('co').value||'India');
 
-/* destination universities: off until approved; review copies can preview with ?show=universities */
-const uniPreview = !LIVE && q.get('show')==='universities';
-if (CONFIG.SHOW_UNIVERSITIES || uniPreview) {
-  document.getElementById('ulist').innerHTML=[["Bangor University","North Wales"],["De Montfort University","Leicester"],["University of Hertfordshire","Hatfield"],["University of Staffordshire","Stoke-on-Trent"]].map(u=>`<li>${u[0]}<small>${u[1]}</small></li>`).join('');
-  document.getElementById('universities').hidden=false;
-  document.getElementById('uni-pending').hidden=CONFIG.SHOW_UNIVERSITIES;
-}
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
