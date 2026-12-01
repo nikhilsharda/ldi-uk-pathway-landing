@@ -21,7 +21,7 @@ Leads are sent only from msmunify.com, as JSON to `/wp-json/ldi/v1/lead`, which 
 - Study mode, budget band, route and under-18 guardian details are sent as new keys and, until the endpoint maps them, also appended to "Preferred channel".
 - Nigeria and Ghana are tagged for the Africa team.
 - Ages 16 to 17 require parent or guardian details and consent.
-- `WEBINAR_REG_URL`: set the Zoom registration link. Until then both Register Now buttons open WhatsApp. The top bar and webinar block hide after the session.
+- `WEBINAR_REG_URL`: the Zoom registration link, used by both Register Now buttons. The top bar and webinar block hide after the session.
 - `APPLY_BY` and `JAN_START`: after 1 December the page says late applications are still taken for January where possible; after 11 January it moves to the next unit.
 - University logos are in `img/uni-*`. The University of Hertfordshire has not permitted use of its logo, so it appears by name only.
 - Fees and entry requirements follow ldtraining.ac.uk and the LD Training recruitment deck (November 2026). Check both before changing them.
