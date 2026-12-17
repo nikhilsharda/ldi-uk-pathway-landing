@@ -146,7 +146,10 @@ nav{position:fixed;top:.9rem;left:0;right:0;z-index:var(--z-nav);display:flex;ju
 .when h3{font-size:1.5rem}.when>p{color:var(--grey);font-size:.9rem;margin-top:.3rem}
 .when dl{margin-top:1.4rem;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.4rem}
 .when dt{font-size:.75rem;color:var(--grey)}.when dd{font-family:var(--display);font-weight:700;font-size:1.3rem}
-@media (max-width:900px){.wgrid{grid-template-columns:1fr}}
+.wgrid.vid{grid-template-columns:.8fr 1.2fr}
+.video{aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.12)}
+.video iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:900px){.wgrid,.wgrid.vid{grid-template-columns:1fr}}
 
 /* how it works */
 .how .jgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,6rem)}
@@ -310,10 +313,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 </head>
 <body>
 
-<div class="wbar" id="wbar" hidden>
-  <span><span class="long">Free live webinar: </span><b>Careers That Travel</b> &middot; 3 Dec<span class="long">ember, 6:30 PM IST (13:00 UTC)</span></span>
-  <a id="wbar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register_bar">Register Now</a>
-</div>
+
 
 <nav aria-label="Primary">
   <div class="pill">
@@ -322,7 +322,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
       <span class="vd"></span>
       <img class="logo m" src="img/msmunify-logo.png" alt="MSM Unify" width="300" height="94">
     </a>
-    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#fees">Fees</a><a href="#webinar" id="webinar-link">Webinar</a><a href="#faq">FAQ</a></div>
+    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#fees">Fees</a><a href="#webinar">Webinar</a><a href="#faq">FAQ</a></div>
     <a class="btn mag" href="#apply" data-track="nav_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
   </div>
 </nav>
@@ -336,11 +336,11 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 
   <div class="wrap hgrid">
     <div>
-      <span class="eyebrow dl rv" data-deadline="eyebrow">Apply by 1 December 2026 for the January 2027 start</span>
+      <span class="eyebrow dl rv" data-deadline="eyebrow">Applications open for the February 2027 start</span>
       <h1 class="rv" style="--d:1"><span class="big1">Start Here.</span><span class="accent">Your potential path to the UK.</span></h1>
       <p class="sub rv" style="--d:2" id="sub">Study online from home first. Potential progression to a UK university is subject to academic, English language and immigration requirements.</p>
       <p class="alt rv" style="--d:3"><a class="link" id="wa-hero" href="#" target="_blank" rel="noopener" data-track="wa_hero">Prefer to talk? Message MSM Unify on WhatsApp</a></p>
-      <p class="roll rv" style="--d:4" data-deadline="roll">Classes begin 11 January 2027. Apply by 1 December so there is time to process your application. Later applications are still welcome, and any we cannot finish in time move to the next unit.</p>
+      <p class="roll rv" style="--d:4" data-deadline="roll">Classes begin the week of 1 February 2027. Complete your enrolment by 26 January 2027, so apply early. Admissions stay open all year and a counsellor confirms your start date.</p>
     </div>
 
     <div class="card rv" style="--d:2" id="apply">
@@ -391,7 +391,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
             <div class="f"><label for="en">English test status</label>
               <select id="en" name="english" required><option value="">Select</option><option>Test completed</option><option>Test booked</option><option>Not taken yet</option><option>Not sure what is needed</option></select></div>
             <div class="f"><label for="in">Preferred start</label>
-              <select id="in" name="intake" required><option value="">Select</option><option>January 2027</option><option>February 2027</option><option>Later in 2027</option><option>Just exploring</option></select></div>
+              <select id="in" name="intake" required><option value="">Select</option><option>February 2027</option><option>Later in 2027</option><option>Just exploring</option></select></div>
             <div class="f full"><label for="bu">How would you fund your studies?</label>
               <select id="bu" name="budget_band" required><option value="">Select</option><option>Funds ready for the first year</option><option>I would need to pay in stages</option><option>Tight budget, I need the most affordable route</option><option>I need funding or a sponsor first</option><option>Not sure yet, still discussing with family</option></select></div>
             <div class="f full"><label for="ch">Best way to reach you</label>
@@ -477,19 +477,14 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 </section>
 
 <section class="webinar" id="webinar">
-  <div class="wrap wgrid">
+  <div class="wrap wgrid vid">
     <div>
       <h2 class="rv">Careers That Travel.</h2>
-      <p class="lead rv" style="--d:1">A free live session on skills and study choices for a global career. Academic, careers and admissions colleagues from LD International, hosted by MSM Unify.</p>
-      <div class="ctas rv" style="--d:2">
-        <a class="btn mag" id="webinar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register">Register Now <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
-      </div>
-      <p class="muted rv" style="--d:3;margin-top:1rem;font-size:.82rem" id="webinar-note">Registration is separate from the eligibility form. The session is recorded.</p>
+      <p class="lead rv" style="--d:1">Watch the recording of our free session on skills and study choices for a global career, with colleagues from LD International, hosted by MSM Unify.</p>
+      <p class="muted rv" style="--d:2;margin-top:1rem;font-size:.82rem">Recorded in December 2026. Dates have changed since the session: classes now begin the week of 1 February 2027.</p>
     </div>
-    <div class="spot when rv" style="--d:1">
-      <h3>Thursday 3 December 2026</h3>
-      <p>45 minutes, live online</p>
-      <dl><div><dt>Lagos</dt><dd>14:00</dd></div><div><dt>Nairobi</dt><dd>16:00</dd></div><div><dt>Karachi</dt><dd>18:00</dd></div><div><dt>Delhi and Colombo</dt><dd>18:30</dd></div><div><dt>Kathmandu</dt><dd>18:45</dd></div><div><dt>UTC</dt><dd>13:00</dd></div></dl>
+    <div class="video rv" style="--d:1">
+      <iframe src="https://www.youtube-nocookie.com/embed/pwpCU-2kF18?rel=0" title="Careers That Travel webinar recording" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -603,7 +598,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 <section class="final">
   <div class="wrap">
     <h2 class="rv">Someday is not an intake.</h2>
-    <p class="lead rv" style="--d:1" data-deadline="final">Apply by Tuesday 1 December 2026 for the January 2027 start. Later applications will be processed for January where possible, otherwise for the following unit.</p>
+    <p class="lead rv" style="--d:1" data-deadline="final">Classes begin the week of 1 February 2027. Apply now and complete your enrolment by Tuesday 26 January 2027.</p>
     <div class="ctas rv" style="--d:2">
       <a class="btn mag" href="#apply" data-track="final_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
       <a class="btn ghost" id="wa-final" href="#" target="_blank" rel="noopener" data-track="wa_final">Chat on WhatsApp <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
@@ -628,13 +623,9 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 /* ============ CONFIG ============ */
 const CONFIG = {
   API_URL: "/wp-json/ldi/v1/lead",     // WordPress endpoint on msmunify.com, which writes to Zoho
-  WEBINAR_REG_URL: "https://us06web.zoom.us/webinar/register/WN_H054JdsoTnqB1800zEOcgA#/registration",   // Zoom registration
-  WEBINAR_ENDS: "2026-12-03T13:45:00Z",
-  APPLY_BY: "2026-12-01T23:59:59Z",    // priority deadline for the January 2027 start
-  JAN_START: "2027-01-11T00:00:00Z",   // first day of January classes
+  ENROL_BY: "2027-01-26T23:59:59Z",    // last day to complete enrolment for the w/b 1 February 2027 start
   WHATSAPP_NUMBER: "917573000329",
   WHATSAPP_TEXT: "Hi, I would like to check my eligibility for the LD International online pathway.",
-  WEBINAR_TEXT: "Hi, please register me for the Careers That Travel webinar on 3 December.",
   AFRICA_TEAM: ["Nigeria","Ghana"]     // routed to the Africa team under Global Sales, not the B2C queue
 };
 /* leads are only sent from msmunify.com; every other host is a review copy */
@@ -660,20 +651,11 @@ if (DOORS[mk]) {
 const waLink = t => `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
 ['wa-hero','wa-ok','wa-final','wa-foot','wa-err'].forEach(id=>{const a=document.getElementById(id);if(a)a.href=waLink(CONFIG.WHATSAPP_TEXT)});
 
-/* webinar: top bar and section share one registration route, both hidden once the session is over */
-['webinar-reg','wbar-reg'].forEach(id=>document.getElementById(id).href = CONFIG.WEBINAR_REG_URL || waLink(CONFIG.WEBINAR_TEXT));
-if (Date.now() > Date.parse(CONFIG.WEBINAR_ENDS)) ['webinar','webinar-link'].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});
-else { document.getElementById('wbar').hidden=false; document.documentElement.classList.add('has-bar'); }
-
-/* the deadline wording moves on by itself: late applications first, then the next unit once January classes begin */
-const NOW=Date.now(), started=NOW>Date.parse(CONFIG.JAN_START);
-if (NOW > Date.parse(CONFIG.APPLY_BY)) {
-  const late='We will do our best to process your application for January. If that is not possible, you start with the following unit.';
-  const copy=started
-    ? {eyebrow:'Applications open for the next study unit',roll:'Admissions are rolling. A counsellor confirms your start date.',final:'Admissions are open on a rolling basis. Apply now for the next study unit.'}
-    : {eyebrow:'Still open: apply now for a January 2027 start',roll:'Classes begin 11 January 2027. '+late,final:late};
+/* once the February enrolment date has passed, the page stops advertising it */
+if (Date.now() > Date.parse(CONFIG.ENROL_BY)) {
+  const copy={eyebrow:'Applications open for the next start date',roll:'Admissions are open all year. A counsellor confirms your start date.',final:'Admissions are open all year. Apply now for the next start date.'};
   document.querySelectorAll('[data-deadline]').forEach(e=>e.textContent=copy[e.dataset.deadline]);
-  if(started) document.querySelectorAll('#in option').forEach(o=>{if(o.textContent==='January 2027')o.remove()});
+  document.querySelectorAll('#in option').forEach(o=>{if(o.textContent==='February 2027')o.remove()});
 }
 
 /* country guidance from LD Training's academic faculty: [Level 3, Level 4] */

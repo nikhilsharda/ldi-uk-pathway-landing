@@ -146,7 +146,10 @@ nav{position:fixed;top:.9rem;left:0;right:0;z-index:var(--z-nav);display:flex;ju
 .when h3{font-size:1.5rem}.when>p{color:var(--grey);font-size:.9rem;margin-top:.3rem}
 .when dl{margin-top:1.4rem;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.4rem}
 .when dt{font-size:.75rem;color:var(--grey)}.when dd{font-family:var(--display);font-weight:700;font-size:1.3rem}
-@media (max-width:900px){.wgrid{grid-template-columns:1fr}}
+.wgrid.vid{grid-template-columns:.8fr 1.2fr}
+.video{aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.12)}
+.video iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:900px){.wgrid,.wgrid.vid{grid-template-columns:1fr}}
 
 /* how it works */
 .how .jgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,6rem)}
@@ -310,10 +313,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 </head>
 <body>
 
-<div class="wbar" id="wbar" hidden>
-  <span><span class="long">Free live webinar: </span><b>Careers That Travel</b> &middot; 3 Dec<span class="long">ember, 6:30 PM IST (13:00 UTC)</span></span>
-  <a id="wbar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register_bar">Register Now</a>
-</div>
+
 
 <nav aria-label="Primary">
   <div class="pill">
@@ -322,7 +322,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
       <span class="vd"></span>
       <img class="logo m" src="data:image/png;base64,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" alt="MSM Unify" width="300" height="94">
     </a>
-    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#fees">Fees</a><a href="#webinar" id="webinar-link">Webinar</a><a href="#faq">FAQ</a></div>
+    <div class="navlinks"><a href="#how">How it works</a><a href="#programmes">Programmes</a><a href="#requirements">Requirements</a><a href="#fees">Fees</a><a href="#webinar">Webinar</a><a href="#faq">FAQ</a></div>
     <a class="btn mag" href="#apply" data-track="nav_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
   </div>
 </nav>
@@ -336,11 +336,11 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 
   <div class="wrap hgrid">
     <div>
-      <span class="eyebrow dl rv" data-deadline="eyebrow">Apply by 1 December 2026 for the January 2027 start</span>
+      <span class="eyebrow dl rv" data-deadline="eyebrow">Applications open for the February 2027 start</span>
       <h1 class="rv" style="--d:1"><span class="big1">Start Here.</span><span class="accent">Your potential path to the UK.</span></h1>
       <p class="sub rv" style="--d:2" id="sub">Study online from home first. Potential progression to a UK university is subject to academic, English language and immigration requirements.</p>
       <p class="alt rv" style="--d:3"><a class="link" id="wa-hero" href="#" target="_blank" rel="noopener" data-track="wa_hero">Prefer to talk? Message MSM Unify on WhatsApp</a></p>
-      <p class="roll rv" style="--d:4" data-deadline="roll">Classes begin 11 January 2027. Apply by 1 December so there is time to process your application. Later applications are still welcome, and any we cannot finish in time move to the next unit.</p>
+      <p class="roll rv" style="--d:4" data-deadline="roll">Classes begin the week of 1 February 2027. Complete your enrolment by 26 January 2027, so apply early. Admissions stay open all year and a counsellor confirms your start date.</p>
     </div>
 
     <div class="card rv" style="--d:2" id="apply">
@@ -391,7 +391,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
             <div class="f"><label for="en">English test status</label>
               <select id="en" name="english" required><option value="">Select</option><option>Test completed</option><option>Test booked</option><option>Not taken yet</option><option>Not sure what is needed</option></select></div>
             <div class="f"><label for="in">Preferred start</label>
-              <select id="in" name="intake" required><option value="">Select</option><option>January 2027</option><option>February 2027</option><option>Later in 2027</option><option>Just exploring</option></select></div>
+              <select id="in" name="intake" required><option value="">Select</option><option>February 2027</option><option>Later in 2027</option><option>Just exploring</option></select></div>
             <div class="f full"><label for="bu">How would you fund your studies?</label>
               <select id="bu" name="budget_band" required><option value="">Select</option><option>Funds ready for the first year</option><option>I would need to pay in stages</option><option>Tight budget, I need the most affordable route</option><option>I need funding or a sponsor first</option><option>Not sure yet, still discussing with family</option></select></div>
             <div class="f full"><label for="ch">Best way to reach you</label>
@@ -477,19 +477,14 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 </section>
 
 <section class="webinar" id="webinar">
-  <div class="wrap wgrid">
+  <div class="wrap wgrid vid">
     <div>
       <h2 class="rv">Careers That Travel.</h2>
-      <p class="lead rv" style="--d:1">A free live session on skills and study choices for a global career. Academic, careers and admissions colleagues from LD International, hosted by MSM Unify.</p>
-      <div class="ctas rv" style="--d:2">
-        <a class="btn mag" id="webinar-reg" href="#" target="_blank" rel="noopener" data-track="webinar_register">Register Now <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
-      </div>
-      <p class="muted rv" style="--d:3;margin-top:1rem;font-size:.82rem" id="webinar-note">Registration is separate from the eligibility form. The session is recorded.</p>
+      <p class="lead rv" style="--d:1">Watch the recording of our free session on skills and study choices for a global career, with colleagues from LD International, hosted by MSM Unify.</p>
+      <p class="muted rv" style="--d:2;margin-top:1rem;font-size:.82rem">Recorded in December 2026. Dates have changed since the session: classes now begin the week of 1 February 2027.</p>
     </div>
-    <div class="spot when rv" style="--d:1">
-      <h3>Thursday 3 December 2026</h3>
-      <p>45 minutes, live online</p>
-      <dl><div><dt>Lagos</dt><dd>14:00</dd></div><div><dt>Nairobi</dt><dd>16:00</dd></div><div><dt>Karachi</dt><dd>18:00</dd></div><div><dt>Delhi and Colombo</dt><dd>18:30</dd></div><div><dt>Kathmandu</dt><dd>18:45</dd></div><div><dt>UTC</dt><dd>13:00</dd></div></dl>
+    <div class="video rv" style="--d:1">
+      <iframe src="https://www.youtube-nocookie.com/embed/pwpCU-2kF18?rel=0" title="Careers That Travel webinar recording" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -603,7 +598,7 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 <section class="final">
   <div class="wrap">
     <h2 class="rv">Someday is not an intake.</h2>
-    <p class="lead rv" style="--d:1" data-deadline="final">Apply by Tuesday 1 December 2026 for the January 2027 start. Later applications will be processed for January where possible, otherwise for the following unit.</p>
+    <p class="lead rv" style="--d:1" data-deadline="final">Classes begin the week of 1 February 2027. Apply now and complete your enrolment by Tuesday 26 January 2027.</p>
     <div class="ctas rv" style="--d:2">
       <a class="btn mag" href="#apply" data-track="final_cta">Check my eligibility <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
       <a class="btn ghost" id="wa-final" href="#" target="_blank" rel="noopener" data-track="wa_final">Chat on WhatsApp <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span></a>
@@ -628,13 +623,9 @@ html.has-bar .hero{padding-top:calc(var(--bar-h) + 6.5rem)}
 /* ============ CONFIG ============ */
 const CONFIG = {
   API_URL: "/wp-json/ldi/v1/lead",     // WordPress endpoint on msmunify.com, which writes to Zoho
-  WEBINAR_REG_URL: "https://us06web.zoom.us/webinar/register/WN_H054JdsoTnqB1800zEOcgA#/registration",   // Zoom registration
-  WEBINAR_ENDS: "2026-12-03T13:45:00Z",
-  APPLY_BY: "2026-12-01T23:59:59Z",    // priority deadline for the January 2027 start
-  JAN_START: "2027-01-11T00:00:00Z",   // first day of January classes
+  ENROL_BY: "2027-01-26T23:59:59Z",    // last day to complete enrolment for the w/b 1 February 2027 start
   WHATSAPP_NUMBER: "917573000329",
   WHATSAPP_TEXT: "Hi, I would like to check my eligibility for the LD International online pathway.",
-  WEBINAR_TEXT: "Hi, please register me for the Careers That Travel webinar on 3 December.",
   AFRICA_TEAM: ["Nigeria","Ghana"]     // routed to the Africa team under Global Sales, not the B2C queue
 };
 /* leads are only sent from msmunify.com; every other host is a review copy */
@@ -660,20 +651,11 @@ if (DOORS[mk]) {
 const waLink = t => `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
 ['wa-hero','wa-ok','wa-final','wa-foot','wa-err'].forEach(id=>{const a=document.getElementById(id);if(a)a.href=waLink(CONFIG.WHATSAPP_TEXT)});
 
-/* webinar: top bar and section share one registration route, both hidden once the session is over */
-['webinar-reg','wbar-reg'].forEach(id=>document.getElementById(id).href = CONFIG.WEBINAR_REG_URL || waLink(CONFIG.WEBINAR_TEXT));
-if (Date.now() > Date.parse(CONFIG.WEBINAR_ENDS)) ['webinar','webinar-link'].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});
-else { document.getElementById('wbar').hidden=false; document.documentElement.classList.add('has-bar'); }
-
-/* the deadline wording moves on by itself: late applications first, then the next unit once January classes begin */
-const NOW=Date.now(), started=NOW>Date.parse(CONFIG.JAN_START);
-if (NOW > Date.parse(CONFIG.APPLY_BY)) {
-  const late='We will do our best to process your application for January. If that is not possible, you start with the following unit.';
-  const copy=started
-    ? {eyebrow:'Applications open for the next study unit',roll:'Admissions are rolling. A counsellor confirms your start date.',final:'Admissions are open on a rolling basis. Apply now for the next study unit.'}
-    : {eyebrow:'Still open: apply now for a January 2027 start',roll:'Classes begin 11 January 2027. '+late,final:late};
+/* once the February enrolment date has passed, the page stops advertising it */
+if (Date.now() > Date.parse(CONFIG.ENROL_BY)) {
+  const copy={eyebrow:'Applications open for the next start date',roll:'Admissions are open all year. A counsellor confirms your start date.',final:'Admissions are open all year. Apply now for the next start date.'};
   document.querySelectorAll('[data-deadline]').forEach(e=>e.textContent=copy[e.dataset.deadline]);
-  if(started) document.querySelectorAll('#in option').forEach(o=>{if(o.textContent==='January 2027')o.remove()});
+  document.querySelectorAll('#in option').forEach(o=>{if(o.textContent==='February 2027')o.remove()});
 }
 
 /* country guidance from LD Training's academic faculty: [Level 3, Level 4] */
